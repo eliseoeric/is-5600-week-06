@@ -1,9 +1,10 @@
-import React from 'react'
+import React from 'react';
 
-export default function Button({text, handleClick}) {
+export default function Button({ text, handleClick, disabled = false }) {
   return (
-    <a href="#" className="f5 no-underline black bg-animate hover-bg-black hover-white inline-flex items-center pa3 ba border-box mr4" onClick={handleClick}>
-      <span className="pl1">{text}</span>
-    </a>
-  )
+    <button type="button" disabled={disabled} onClick={handleClick}
+      className={`f5 bg-white dark-gray ba br2 ph3 pv2 ma2 ${disabled ? 'o-40' : 'pointer dim'}`}>
+      {text}
+    </button>
+  );
 }
