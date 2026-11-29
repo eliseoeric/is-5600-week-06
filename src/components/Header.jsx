@@ -1,19 +1,13 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-const Header = () => {
+export default function Header() {
   return (
-    <nav className="dt w-100 border-box pa3 ph5-ns">
-      <a className="dtc v-mid mid-gray link dim w-25" href="/" title="Home">
-        <img src="https://img.logoipsum.com/280.svg" className="dib w2 h2 br-100" alt="Site Name" />
-      </a>
-      <div className="dtc v-mid w-75 tr">
-        <a className="link dim dark-gray f6 f5-ns dib mr3 mr4-ns" href="/" title="Products">Products</a>
-        <a className="link dim dark-gray f6 f5-ns dib mr3 mr4-ns" href="/cart" title="Cart">Cart</a>
-        <a className="link dim dark-gray f6 f5-ns dib" href="/contact" title="/contact">Contact</a>
-      </div>
-    </nav>
-
+    <header className="bb b--black-10 mb3">
+      <nav aria-label="Main navigation" className="flex items-center justify-between pa3 ph4-ns">
+        <Link to="/" className="f3 fw6 dark-gray no-underline">Fullstack Prints</Link>
+        <Link to="/" className="link dark-gray underline-hover">Products</Link>
+      </nav>
+    </header>
   );
 }
-
-export default Header;
